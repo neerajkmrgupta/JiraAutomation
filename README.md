@@ -12,7 +12,7 @@ This project automates creating JIRA issues from an Excel sheet using Python.
 ## Setup
 
 1. Clone the repo:
-git clone <repo_url>
+git clone <https://github.com/neerajkmrgupta/JiraAutomation>
 
 2. Install Dependencies
 pip install -r requirements.txt [file is present as part of repo]
