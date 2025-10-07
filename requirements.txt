@@ -1,0 +1,6 @@
+jira
+pandas
+openpyxl
+python-dotenv
+tqdm
+tk
